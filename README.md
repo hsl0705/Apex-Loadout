@@ -78,7 +78,7 @@ python3 -m http.server 8000
 
 ## Image credits
 
-Weapon images are in-game renders from Apex Legends, © Electronic Arts Inc. / Respawn Entertainment, used only for this non-commercial school project.
+Weapon images are in-game renders from Apex Legends, downloaded from Namu Wiki (namu.wiki). © Electronic Arts Inc. / Respawn Entertainment, used only for this non-commercial school project.
 
 ## Disclaimer
 
