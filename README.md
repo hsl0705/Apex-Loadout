@@ -1,16 +1,19 @@
-# LoadoutLab: Apex Legends Weapon Guide & Loadout Builder
+# Apex Loadout: Apex Legends Weapon Guide & Loadout Builder
 
-LoadoutLab is a web service for Apex Legends players. It helps them understand every floor weapon and build a balanced two-gun loadout.
+Apex Loadout is a web service for Apex Legends players. It helps them understand every floor weapon and build a balanced two-gun loadout.
 It was made for Assignment 3 of **Introduction to AI Programming (2026 Fall)** by **이휘성 (20260510)**.
 
-- **Live site:** `https://YOUR-PROJECT.vercel.app` ← replace after deploying
+- **Live site:** https://apex-loadout.vercel.app
+- **GitHub:** https://github.com/hsl0705/Apex-Loadout
 - **Data reference:** Season 31 · Cipher
 
 ## Why
 
+Apex Legends was hard for me when I first started, but it is now my favourite game. I have watched many new players find the game too hard to get into and quit after a few matches, so I wanted to build a website that helps new players get past that first barrier.
+
 Apex Legends has 26 floor weapons, 7 weapon classes and 6 ammo types. New players often do not know which guns to pick up or which two guns work well together.
-Common mistakes are carrying two snipers, or carrying two guns that use different ammo and running out of both.
-LoadoutLab explains each weapon in one place. It also recommends partner weapons and gives a reason for every recommendation.
+Common mistakes are carrying two snipers, or carrying no gun for close-range fights.
+Apex Loadout explains each weapon in one place. It also recommends partner weapons and gives a reason for every recommendation.
 
 ## Main features
 
@@ -42,7 +45,7 @@ The total score maps to a grade: S ≥ 6, A ≥ 4.5, B ≥ 3, and C below that.
 ## Project structure
 
 ```
-loadoutlab/
+Apex-Loadout/
 ├── index.html          Armory (landing page): weapon list + filters
 ├── weapon.html         Weapon detail (reads ?id=)
 ├── loadout.html        Loadout builder
@@ -54,7 +57,7 @@ loadoutlab/
 ├── js/armory.js        Armory page logic
 ├── js/weapon.js        Weapon detail page logic
 ├── js/loadout.js       Loadout builder logic
-└── images/weapons/     Optional weapon images (see README.txt inside)
+└── images/weapons/     Weapon images, one per weapon (<id>.webp)
 ```
 
 ## Run locally
@@ -75,10 +78,10 @@ python3 -m http.server 8000
 
 ## Image credits
 
-Weapon images: **SOURCE-NAME (URL)**, © Electronic Arts Inc. / Respawn Entertainment. They are used for a non-commercial school project only.
+Weapon images are in-game renders from Apex Legends, © Electronic Arts Inc. / Respawn Entertainment, used only for this non-commercial school project.
 
 ## Disclaimer
 
-LoadoutLab is an unofficial, non-commercial student project. It is not affiliated with Electronic Arts or Respawn Entertainment.
+Apex Loadout is an unofficial, non-commercial student project. It is not affiliated with Electronic Arts or Respawn Entertainment.
 Apex Legends and the weapon names are © Electronic Arts Inc.
 Stats are reference values compiled from community stat sheets with Season 31 patch-note changes applied, so they may differ from the live game.

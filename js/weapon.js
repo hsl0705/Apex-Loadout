@@ -12,7 +12,7 @@ if (!w) {
       <a class="btn btn-primary" href="index.html">Back to the Armory</a>
     </div>`;
 } else {
-  document.title = `${w.name} · LoadoutLab`;
+  document.title = `${w.name} · Apex Loadout`;
 
   const index = WEAPONS.indexOf(w);
   const prev = WEAPONS[(index - 1 + WEAPONS.length) % WEAPONS.length];

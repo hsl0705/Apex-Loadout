@@ -47,7 +47,7 @@ function damageText(w) {
 function weaponArt(w, size = "") {
   const color = AMMO[w.ammo].color;
   const img = WEAPON_IMAGES.includes(w.id)
-    ? `<img src="images/weapons/${w.id}.png" alt="${w.name}" loading="lazy" onerror="this.remove()">`
+    ? `<img src="images/weapons/${w.id}.webp" alt="${w.name}" loading="lazy" onerror="this.remove()">`
     : "";
   return `
     <div class="weapon-art ${size}" style="--ammo:${color}">

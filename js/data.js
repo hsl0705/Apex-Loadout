@@ -1,5 +1,5 @@
 /*
- * LoadoutLab weapon data
+ * Apex Loadout weapon data
  * ----------------------
  * Base values come from community stat sheets, with the Season 31 "Cipher"
  * patch-note changes applied (Hemlok, L-STAR, Wingman, Mozambique -> Care Package).
@@ -292,9 +292,9 @@ const CLASSIC_COMBOS = [
 ];
 
 /*
- * Weapon images: images/weapons/<id>.png (e.g. r301.png).
+ * Weapon images: images/weapons/<id>.webp (e.g. r301.webp).
  * Every weapon is listed, so every weapon looks for its image.
  * Remove an id here if that weapon has no image file (avoids a 404 error);
  * it then shows a colored placeholder instead.
  */
-const WEAPON_IMAGES = WEAPONS.map(w => w.id);
+const WEAPON_IMAGES = WEAPONS.map(w => w.id);   // all 26 images are in images/weapons/<id>.webp
