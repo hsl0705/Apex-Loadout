@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loadout Builder · LoadoutLab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="loadout">
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">LL</span>LoadoutLab</a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html" data-page="armory">Armory</a>
+        <a href="loadout.html" data-page="loadout">Loadout Builder</a>
+        <a href="about.html" data-page="about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-head">
+      <h1>Loadout Builder</h1>
+      <p class="muted">Pick a weapon from the list. LoadoutLab recommends the best partner and explains why.
+         Pick a second weapon to get a full loadout rating.</p>
+    </div>
+
+    <!-- Weapon picker -->
+    <section class="picker panel">
+      <div class="chip-row" id="picker-tabs"></div>
+      <div class="picker-grid" id="picker-grid"></div>
+      <p class="muted small-text"><span class="star">★</span> = recommended partner for your current weapon</p>
+    </section>
+
+    <!-- The two weapon slots -->
+    <section class="slots">
+      <div class="slot" id="slot-0"></div>
+      <div class="slot-plus">+</div>
+      <div class="slot" id="slot-1"></div>
+    </section>
+
+    <!-- Recommendations or analysis -->
+    <section id="result"></section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>LoadoutLab is an unofficial, non-commercial student project made for the course
+         "Introduction to AI Programming" (2026 Fall). Not affiliated with Electronic Arts or Respawn Entertainment.
+         Apex Legends and weapon names/images © Electronic Arts Inc.</p>
+      <p class="muted">Recommendations come from simple rules (range, ammo, class and tier) written by the author.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/loadout.js"></script>
+</body>
+</html>

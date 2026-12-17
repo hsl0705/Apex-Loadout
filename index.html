@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadoutLab · Apex Legends Weapon Guide</title>
+  <meta name="description" content="Learn every Apex Legends weapon and build a balanced two-gun loadout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="armory">
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">LL</span>LoadoutLab</a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html" data-page="armory">Armory</a>
+        <a href="loadout.html" data-page="loadout">Loadout Builder</a>
+        <a href="about.html" data-page="about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-head">
+      <h1>Armory</h1>
+      <p class="muted">Every floor weapon with its class, ammo, damage, strengths and weaknesses.
+         Click a weapon for optics, ammo and tips, or <a href="loadout.html">build a loadout</a>.
+         New here? <a href="about.html">See how LoadoutLab works</a>.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chip-row" id="class-filter" role="tablist" aria-label="Filter by class"></div>
+      <div class="toolbar-right">
+        <input type="search" id="search" placeholder="Search weapons..." aria-label="Search weapons">
+        <select id="ammo-filter" aria-label="Filter by ammo">
+          <option value="all">All ammo</option>
+        </select>
+        <select id="range-filter" aria-label="Filter by range">
+          <option value="all">All ranges</option>
+          <option value="close">Close range</option>
+          <option value="mid">Mid range</option>
+          <option value="long">Long range</option>
+        </select>
+        <select id="sort" aria-label="Sort weapons">
+          <option value="default">Sort: by class</option>
+          <option value="damage">Sort: damage (high → low)</option>
+          <option value="name">Sort: name (A → Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="result-count muted" id="result-count"></p>
+    <div class="card-grid" id="weapon-grid"></div>
+    <p class="empty" id="empty" hidden>No weapons match these filters.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>LoadoutLab is an unofficial, non-commercial student project made for the course
+         "Introduction to AI Programming" (2026 Fall). Not affiliated with Electronic Arts or Respawn Entertainment.
+         Apex Legends and weapon names/images © Electronic Arts Inc.</p>
+      <p class="muted">Stats are reference values and may differ from the live game.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/armory.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · LoadoutLab</title>
+  <meta name="description" content="Learn every Apex Legends weapon and build a balanced two-gun loadout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">LL</span>LoadoutLab</a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html" data-page="armory">Armory</a>
+        <a href="loadout.html" data-page="loadout">Loadout Builder</a>
+        <a href="about.html" data-page="about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow" id="season-tag"></p>
+        <h1>Pick the right two guns.<br><span class="accent">Every drop.</span></h1>
+        <p class="hero-sub">
+          LoadoutLab is a weapon guide for Apex Legends players. Learn what every gun is good at,
+          which optic and how much ammo to bring, then build a two-gun loadout that covers every fight.
+        </p>
+        <div class="hero-actions">
+          <a href="loadout.html" class="btn btn-primary">Build a loadout</a>
+          <a href="index.html" class="btn btn-ghost">Browse the Armory</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2 class="section-title">Why LoadoutLab?</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="feature-num">01</span>
+          <h3>Too many guns</h3>
+          <p>Apex has over 25 floor weapons across 7 classes and 6 ammo types. New players
+             do not know which ones are worth picking up.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">02</span>
+          <h3>Bad combinations</h3>
+          <p>Two snipers, or two guns with no matching ammo, lose fights before they start.
+             LoadoutLab checks range coverage and ammo for you.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">03</span>
+          <h3>Every reason explained</h3>
+          <p>Each recommendation shows <em>why</em> it works, so you learn the logic
+             and can make your own choices in game.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2 class="section-title">How it works</h2>
+      <ol class="steps">
+        <li><strong>Browse the Armory.</strong> Filter weapons by class or ammo and compare damage, pros and cons.</li>
+        <li><strong>Open a weapon.</strong> See the recommended optics, how much ammo to carry and a quick tip.</li>
+        <li><strong>Build a loadout.</strong> Pick one gun and LoadoutLab suggests the best partner, with reasons and a grade.</li>
+      </ol>
+    </section>
+
+    <section class="container section">
+      <h2 class="section-title">Top picks this season</h2>
+      <div class="card-grid" id="top-picks"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>LoadoutLab is an unofficial, non-commercial student project made for the course
+         "Introduction to AI Programming" (2026 Fall). Not affiliated with Electronic Arts or Respawn Entertainment.
+         Apex Legends and weapon names/images © Electronic Arts Inc.</p>
+      <p class="muted">Stats are reference values and may differ from the live game.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    document.getElementById("season-tag").textContent = "Weapon guide · " + SEASON_LABEL;
+    const picks = WEAPONS.filter(w => w.tier === "S");
+    document.getElementById("top-picks").innerHTML = picks.map(w => `
+      <a class="weapon-card" href="weapon.html?id=${w.id}">
+        ${weaponArt(w)}
+        <div class="weapon-card-body">
+          <div class="weapon-card-top">
+            <span class="class-tag">${CLASSES[w.cls].label}</span>
+            ${ammoBadge(w)}
+          </div>
+          <h3>${w.name}</h3>
+          <p class="muted">${w.pros[0]}</p>
+        </div>
+      </a>`).join("");
+  </script>
+</body>
+</html>
